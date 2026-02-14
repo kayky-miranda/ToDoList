@@ -11,6 +11,6 @@ public class UserController {
 
     @PostMapping("/")
     public void create(@RequestBody User user){
-        System.out.println(user.getName());
+        System.out.println(user.getUsername());
     }
 }
